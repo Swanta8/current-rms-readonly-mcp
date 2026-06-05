@@ -1,0 +1,55 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Current RMS MCP — read-only Model Context Protocol server">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1221"/>
+      <stop offset="0.55" stop-color="#11203B"/>
+      <stop offset="1" stop-color="#0A2A3F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#22D3A6"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+
+  <!-- subtle node/graph motif on the right -->
+  <g opacity="0.5" stroke="url(#accent)" stroke-width="2" fill="none">
+    <line x1="980" y1="80" x2="1080" y2="140"/>
+    <line x1="1080" y1="140" x2="1010" y2="230"/>
+    <line x1="1080" y1="140" x2="1140" y2="220"/>
+    <line x1="980" y1="80" x2="1010" y2="230"/>
+  </g>
+  <g fill="url(#accent)" filter="url(#glow)">
+    <circle cx="980" cy="80" r="8"/>
+    <circle cx="1080" cy="140" r="10"/>
+    <circle cx="1010" cy="230" r="8"/>
+    <circle cx="1140" cy="220" r="7"/>
+  </g>
+
+  <!-- lock glyph -->
+  <g transform="translate(76,110)">
+    <rect x="0" y="40" width="86" height="68" rx="14" fill="url(#accent)"/>
+    <path d="M16 40 v-14 a27 27 0 0 1 54 0 v14" stroke="url(#accent)" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <circle cx="43" cy="70" r="9" fill="#0B1221"/>
+    <rect x="39" y="74" width="8" height="20" rx="4" fill="#0B1221"/>
+  </g>
+
+  <!-- title -->
+  <text x="210" y="150" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#F8FAFC" letter-spacing="-1">Current RMS <tspan fill="url(#accent)">MCP</tspan></text>
+  <text x="212" y="196" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#94A3B8">A read-only Model Context Protocol server for Current RMS</text>
+
+  <!-- pills -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600">
+    <rect x="212" y="226" width="150" height="40" rx="20" fill="#1E293B" stroke="#334155"/>
+    <text x="287" y="252" fill="#22D3A6" text-anchor="middle">READ-ONLY</text>
+    <rect x="374" y="226" width="120" height="40" rx="20" fill="#1E293B" stroke="#334155"/>
+    <text x="434" y="252" fill="#38BDF8" text-anchor="middle">FastMCP</text>
+    <rect x="506" y="226" width="150" height="40" rx="20" fill="#1E293B" stroke="#334155"/>
+    <text x="581" y="252" fill="#E2E8F0" text-anchor="middle">Python 3.10+</text>
+  </g>
+</svg>

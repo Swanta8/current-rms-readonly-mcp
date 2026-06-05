@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.mcp.json
+!.mcp.json.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS / editors
+.DS_Store
+
+# Downloaded artifacts
+tmp/
+*.pdf

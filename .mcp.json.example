@@ -1,0 +1,13 @@
+{
+  "_comment": "Copy to .mcp.json (gitignored) and paste your Current RMS API token. Adjust the command path if your venv lives elsewhere. This server is read-only.",
+  "mcpServers": {
+    "current-rms": {
+      "command": "/ABSOLUTE/PATH/TO/current-rms-mcp/.venv/bin/python",
+      "args": ["-m", "current_rms_mcp"],
+      "env": {
+        "CURRENT_RMS_SUBDOMAIN": "your-subdomain",
+        "CURRENT_RMS_API_KEY": "REPLACE_WITH_YOUR_TOKEN"
+      }
+    }
+  }
+}
